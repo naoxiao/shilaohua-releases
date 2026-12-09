@@ -1,0 +1,46 @@
+name: 问题反馈 / 页面适配
+description: 反馈摇一摇无法关闭的页面、误点问题或使用异常
+title: "[反馈] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢您的反馈！请注意：**Issues 页面完全公开，请勿在截图或文字中包含手机号、聊天记录、订单号或激活码等个人隐私信息。**
+        如需处理购买、激活码找回等订单问题，请发邮件至 erenformoney@gmail.com。
+  - type: input
+    id: app_version
+    attributes:
+      label: 本软件版本号
+      placeholder: 例如：0.1.0（可在软件“设置”页底部查看）
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号与系统版本
+      placeholder: 例如：华为 Mate 60 / Android 14 / 魅族 Flyme 11
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 开屏页无法摇一摇关闭
+        - 弹窗无法摇一摇关闭
+        - 推广卡片无法摇一摇关闭
+        - 浮窗无法摇一摇关闭
+        - 发生误点或误触发
+        - 权限开启 / 安装问题
+        - 功能建议 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 具体情况说明
+      description: 请说明涉及哪个 App、具体出现在什么页面、摇一摇后的表现。
+      placeholder: 例如：打开某某 App 进入首页后弹出活动弹窗，摇一摇没有反应……
+    validations:
+      required: true

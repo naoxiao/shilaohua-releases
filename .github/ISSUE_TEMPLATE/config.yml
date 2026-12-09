@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 官方下载站与购买激活
+    url: https://erenformoney.com
+    about: 前往官方网站下载最新版本、购买或找回激活码
+  - name: 邮件联系客服（订单与激活码问题）
+    url: mailto:erenformoney@gmail.com
+    about: 涉及付款订单、本机编号或激活码的问题请发邮件，不要在公开 Issue 中泄露隐私
