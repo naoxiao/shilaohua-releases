@@ -7,7 +7,7 @@
 - **最新版本下载（GitHub Releases）**：👉 [**点击前往 Releases 下载最新 APK**](https://github.com/naoxiao/shilaohua-releases/releases/latest)
 - **官方下载站与购买激活**：👉 [https://erenformoney.com](https://erenformoney.com)
 - **硬核横向对比视频（B 站）**：🎬 [**李跳跳、GKD、跳跳虎、disAD 四强硬核横评！遇上“合法+通用规则”的新对手谁更顶？**](https://b23.tv/aENuqKF)
-- **当前最新版本**：`v0.1.1`（Android 7.0+，免费试用 20 分钟）
+- **当前最新版本**：`v0.1.2`（Android 7.0+）
 
 ---
 
@@ -45,7 +45,7 @@
 
 - **完全离线运行**：本软件不联网，不收集、不上传您手机上的任何屏幕内容或个人数据。
 - **仅在摇动时响应**：软件仅在您主动摇一摇手机时替您点击页面原有按钮，不做后台静默操作。
-- **购买与激活**：免费试用 20 分钟，满意后可一次买断、永久使用（9.9 元基础功能 / 19.8 元全部功能，已购 9.9 元可补差价升级）。购买时仅需使用软件显示的 8 位“本机编号”，前往软件内“购买与激活”或官网 [https://erenformoney.com/buy](https://erenformoney.com/buy) 即可获取离线激活码。
+- **购买与激活**：一次买断、永久使用（9.9 元基础功能 / 19.8 元全部功能，已购 9.9 元可补差价升级）。购买时仅需使用软件显示的 8 位“本机编号”，前往软件内“购买与激活”或官网 [https://erenformoney.com/buy](https://erenformoney.com/buy) 即可获取离线激活码。
 
 ---
 
