@@ -7,7 +7,7 @@
 - **最新版本下载（GitHub Releases）**：👉 [**点击前往 Releases 下载最新 APK**](https://github.com/naoxiao/shilaohua-releases/releases/latest)
 - **官方下载站与购买激活**：👉 [https://erenformoney.com](https://erenformoney.com)
 - **硬核横向对比视频（B 站）**：🎬 [**李跳跳、GKD、跳跳虎、disAD 四强硬核横评！遇上“合法+通用规则”的新对手谁更顶？**](https://b23.tv/aENuqKF)
-- **当前最新版本**：`v0.1.2`（Android 7.0+）
+- **当前最新版本**：`v0.1.3`（Android 7.0+）
 
 ---
 
