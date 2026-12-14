@@ -24,6 +24,37 @@
 
 ---
 
+## 软件界面预览
+
+界面简洁清爽、全离线运行；首页顶部即可直接调节“摇的力度”（支持“不容易误触”等多档灵敏度），下滑可开启“教一下”与“防止乱跳转”三件套。点击图片可查看大图：
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="./assets/ui_home_top.png"><img src="./assets/ui_home_top.png" width="190" alt="首页上半屏：运行状态、摇的力度（不容易误触）、摇一下就关与底部下滑提示" /></a><br />
+      <b>首页 · 力度与开关</b><br />
+      <sub>“摇的力度”置顶，一目了然</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="./assets/ui_home_bottom.png"><img src="./assets/ui_home_bottom.png" width="190" alt="首页下半屏：四大关闭开关、教一下与防止乱跳转三件套" /></a><br />
+      <b>首页 · 教一下与防乱跳</b><br />
+      <sub>下滑开启“教一下”和防乱跳</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="./assets/ui_shake_test.png"><img src="./assets/ui_shake_test.png" width="190" alt="测摇晃力度页面：实时峰值加速度与灵敏度阈值" /></a><br />
+      <b>测摇晃力度</b><br />
+      <sub>实时查看力度与灵敏度刻度</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="./assets/ui_teach.png"><img src="./assets/ui_teach.png" width="190" alt="教一下页面：用截图圈出关闭按钮、规则导出与导入" /></a><br />
+      <b>教一下</b><br />
+      <sub>截图圈选按钮，支持导入导出</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 硬核横评对比视频（vs 李跳跳 / GKD / 跳跳虎 / disAD）
 
 想在 90 秒内直观了解本工具与传统跳广告软件的本质差异？点击下方封面前往 B 站观看完整 10 维度硬核横评：
