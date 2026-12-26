@@ -7,19 +7,19 @@ body:
     attributes:
       value: |
         感谢您的反馈！请注意：**Issues 页面完全公开，请勿在截图或文字中包含手机号、聊天记录、订单号或激活码等个人隐私信息。**
-        如需处理购买、激活码找回等订单问题，请发邮件至 erenformoney@gmail.com。
+        如需处理购买、激活码找回或换机等订单问题，请发邮件至 erenformoney@gmail.com。
   - type: input
     id: app_version
     attributes:
       label: 本软件版本号
-      placeholder: 例如：0.1.0（可在软件“设置”页底部查看）
+      placeholder: 例如：0.5.1（可在软件“设置”页底部查看）
     validations:
       required: true
   - type: input
     id: device
     attributes:
       label: 手机型号与系统版本
-      placeholder: 例如：华为 Mate 60 / Android 14 / 魅族 Flyme 11
+      placeholder: 例如：华为 Mate 60 / Android 14 / 魅族 Flyme 12
     validations:
       required: true
   - type: dropdown
@@ -29,10 +29,12 @@ body:
       options:
         - 开屏页无法摇一摇关闭
         - 弹窗无法摇一摇关闭
-        - 推广卡片无法摇一摇关闭
+        - 推广卡片或推广横幅无法摇一摇关闭
         - 浮窗无法摇一摇关闭
+        - 防止乱跳转问题（购物拉回 / 取消跳转提醒 / 偷偷下载）
+        - 教一下 / 自学习 / 规则导入导出问题
         - 发生误点或误触发
-        - 权限开启 / 安装问题
+        - 后台不灵 / 权限开启 / 安装问题
         - 功能建议 / 其他
     validations:
       required: true
