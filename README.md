@@ -14,7 +14,7 @@
 - **最新版本下载（GitHub Releases）**：👉 [**点击前往 Releases 下载最新 APK**](https://github.com/naoxiao/shilaohua-releases/releases/latest)
 - **官方下载站与购买激活**：👉 [https://erenformoney.com](https://erenformoney.com)（[查看全部版本记录](https://erenformoney.com/versions)）
 - **硬核横向对比视频（B 站）**：🎬 [**李跳跳、GKD、跳跳虎、disAD 四强硬核横评！遇上“合法+通用规则”的新对手谁更顶？**](https://b23.tv/aENuqKF)
-- **当前最新版本**：`v0.8.2`（Android 7.0+，安装包约 2.9 MB，全部功能可免费试用 2 小时，未激活时卸载重装可“无限试用”；[查看各版本更新摘要](#版本更新摘要)）
+- **当前最新版本**：`v0.8.3`（Android 7.0+，安装包约 2.9 MB，全部功能可免费试用 2 小时，未激活时卸载重装可“无限试用”；[查看各版本更新摘要](#版本更新摘要)）
 
 ---
 
@@ -165,11 +165,12 @@ apksigner verify --print-certs shilaohua-*.apk
 > 为避免误装已修复问题的旧版本，本仓库仅通过 [Releases 最新版本](https://github.com/naoxiao/shilaohua-releases/releases/latest) 提供当前最新正式版安装包，**不提供历史旧版本的下载方式**；以下保留各正式版更新摘要供查阅，也可前往官网 [版本记录](https://erenformoney.com/versions) 查看。
 
 <!-- VERSION_HISTORY_START -->
-- **v0.8.2**（2026-12-30，当前最新）：新增控制中心与通知栏快捷开关支持一键暂停与恢复触控辅助，加强模态遮罩与内置数字键盘防误触。
+- **v0.8.3**（2026-12-31，当前最新）：修复推广激励视频页顶栏关闭键在亮色画面或无音量键时无法摇一摇关闭，收紧弹窗中文“关闭”按钮匹配，优化推广横幅角标识别。
 
 <details>
-<summary><b>v0.8.x 历史版本</b>（2 个）</summary>
+<summary><b>v0.8.x 历史版本</b>（3 个）</summary>
 
+- **v0.8.2**（2026-12-30）：新增控制中心与通知栏快捷开关支持一键暂停与恢复触控辅助，加强模态遮罩与内置数字键盘防误触。
 - **v0.8.1**（2026-12-30）：强化本机离线运行校验与稳定性，优化冷启动响应与半屏工具栏防误触。
 - **v0.8.0**（2026-12-30）：新增推广激励视频页独立卡片与挽留弹窗子开关、全屏插屏演示动画，优化识别速度与多类弹窗浮窗关闭。
 
